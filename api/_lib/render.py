@@ -247,7 +247,7 @@ async def render_quote(
     display_name_width = 400
     await asyncio.to_thread(draw_text_wrapped, canvas=cv, x=x, y=y + ((20 + text_height / 2) if not new else 330), ax=0.5, ay=0.5, align=TextAlign.Center, width=display_name_width, text=f"- {display_name}" if not new else display_name, font=cv_font, size=32 if not new else 38, fill=fill)
     await asyncio.to_thread(draw_text_wrapped, canvas=cv, x=x, y=y + ((45 + text_height / 2) if not new else 355), ax=0.5, ay=0.5, align=TextAlign.Center, width=100, text=f"@{username}", font=cv_font, size=22 if not new else 26, fill=Paint.Color((89, 89, 89, 255)))
-    await asyncio.to_thread(draw_text_wrapped, canvas=cv, x=(815 if not new else 545) if not flip else 70, y=435 if not new else y + 355, ax=0.5, ay=0.5, align=TextAlign.Center, width=100, text="heist.lol", font=cv_font, size=24, fill=Paint.Color((89, 89, 89, 255)))
+    await asyncio.to_thread(draw_text_wrapped, canvas=cv, x=(815 if not new else 545) if not flip else 70, y=435 if not new else y + 355, ax=0.5, ay=0.5, align=TextAlign.Center, width=100, text="bore.breed.rip", font=cv_font, size=24, fill=Paint.Color((89, 89, 89, 255)))
     
     if new:
         await asyncio.to_thread(draw_text_wrapped, canvas=cv, x=x, y=y + 135, ax=0.5, ay=0.5, align=TextAlign.Center, width=250, text="" "", font=cv_font, size=225, fill=fill)
