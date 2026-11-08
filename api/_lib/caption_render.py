@@ -45,7 +45,7 @@ async def render_caption(*, image_bytes: bytes, caption: str, to_gif: bool = Fal
 
         async def process_frame(frame):
             try:
-                FontDB.LoadFromDir(FONT_DIR)
+                FontDB.LoadFromDir(str(FONT_DIR))
                 caption_height = await asyncio.to_thread(lambda: min(max(int(frame.height * 0.25), 50), 350))
                 new_image = await asyncio.to_thread(lambda: Image.new('RGBA', (frame.width, frame.height + caption_height), color='white'))
                 await asyncio.to_thread(lambda: new_image.paste(frame, (0, caption_height)))
