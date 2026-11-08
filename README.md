@@ -5,7 +5,7 @@ ported from heist-v3. Deployed to Vercel.
 ## Local dev
 python3.12 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-uvicorn api.index:app --reload --port 8000
+uvicorn index:app --reload --port 8000
 
 ## Deploy
 vercel --prod

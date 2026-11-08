@@ -1,15 +1,7 @@
-"""Vercel ASGI entry point; mounts /quote and /caption routers."""
+"""Legacy re-export.
 
-from fastapi import FastAPI
-from api._lib.render import router as quote_router
-from api._lib.caption_render import router as caption_router
+Top-level index.py is the real Vercel entrypoint; this module keeps
+`from api.index import app` working.
+"""
 
-app = FastAPI(title="bore media api")
-app.include_router(quote_router)
-app.include_router(caption_router)
-
-
-@app.get("/healthz")
-def healthz():
-    """Readiness probe without triggering a render."""
-    return {"ok": True}
+from index import app  # noqa: F401
